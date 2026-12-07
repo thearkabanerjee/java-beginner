@@ -45,8 +45,7 @@ public class Counter {
    * Stuck? Press "What do I do next?" under this task.
    */
   static String greeting(String station) {
-    throw new UnsupportedOperationException(
-        "TODO: return the greeting");
+    return ("Welcome to tapri, " + station);
   }
 
   /**
@@ -64,8 +63,7 @@ public class Counter {
    * Stuck? Press "What do I do next?" under this task.
    */
   static String priceLine(String item, int price) {
-    throw new UnsupportedOperationException(
-        "TODO: return the price line");
+    return (item + ": ₹" + price);
   }
 
   /**

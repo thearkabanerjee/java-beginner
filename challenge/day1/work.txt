@@ -5,6 +5,9 @@ For example, running java Counter.java shows Tapri Counter is open and nothing m
 
 What do I do next?
 Check this task
+
+[**DONE**]
+
 2.Counter.java: greet a station by its code
 
 In Counter.java, make greeting(station) return the text Welcome to Tapri, then a comma and a space, then the station code it was given. It returns the text; it does not print it.
@@ -12,6 +15,10 @@ For example, greeting("SBC") returns Welcome to Tapri, SBC and greeting("NDLS") 
 
 What do I do next?
 Check this task
+
+[**DONE**]
+
+
 3.Counter.java: build one menu line
 
 In Counter.java, make priceLine(item, price) return one menu line: the item, a colon and a space, the rupee sign ₹, then the price, with no space between the rupee sign and the price. It returns the text; it does not print it.
@@ -19,6 +26,10 @@ For example, priceLine("Masala chai", 40) returns Masala chai: ₹40 and priceLi
 
 What do I do next?
 Check this task
+
+
+[**DONE**] 
+
 4.Counter.java: print the whole menu
 
 In Counter.java, make printMenu() print the menu: one line per item, in the order of ITEMS, each line being the priceLine of that item and its price from PRICES, and each line ending with a line break. Print nothing else, no title and no empty line.
