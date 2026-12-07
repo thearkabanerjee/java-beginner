@@ -36,6 +36,9 @@ In Counter.java, make printMenu() print the menu: one line per item, in the orde
 For example, it prints Masala chai: ₹40, then Cutting chai: ₹25, then Bun maska: ₹50, each on its own line.
 
 What do I do next?
+
+
+
 5.InterviewCounter.java, predict what print and println show
 
 In Counter.java, make predictOutput() return the lines that the code in its comment leaves on the screen, one string per line, in order, without the line breaks.
@@ -43,3 +46,6 @@ The check runs the same code and compares your list with what Java really printe
 
 What do I do next?
 Check this task
+
+
+[** DONE **]

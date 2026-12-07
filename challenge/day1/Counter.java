@@ -84,6 +84,9 @@ public class Counter {
    */
   static void printMenu() {
     // Write your code here.
+    for (String Items : ITEMS) {
+      System.out.println(Items);
+    }
   }
 
   /**
