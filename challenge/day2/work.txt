@@ -6,6 +6,9 @@ For example, after your change Ledger.MASALA_CHAI is 40, and code that tries to 
 
 What do I do next?
 Check this task
+
+[** DONE **] 
+
 2.Ledger.java: litres of milk for some cups
 
 In Ledger.java, make milkLitres(cups) return the litres of milk for that many cups, as a double, using MILK_PER_CUP (0.125 litres a cup). No cups need no milk.

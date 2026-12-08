@@ -21,9 +21,9 @@ public class Ledger {
    *
    * Stuck? Press "What do I do next?" under this task.
    */
-  static int MASALA_CHAI = 0;
-  static int CUTTING_CHAI = 0;
-  static int BUN_MASKA = 0;
+  static final int MASALA_CHAI = 40;
+  static final int CUTTING_CHAI = 25;
+  static final int BUN_MASKA = 50;
 
   /** The rupee sign, as a single character. */
   static final char RUPEE = '₹';
