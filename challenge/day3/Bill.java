@@ -112,7 +112,7 @@ public class Bill {
    * Stuck? Press "What do I do next?" under this task.
    */
   static List<String> predictCasts() {
-    return List.of(); // Replace with your prediction.
+    return List.of("57", "-57", "0.30000000000000004", "-126", "6.0"); // Replace with your prediction.
   }
 
   /**
