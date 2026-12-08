@@ -25,6 +25,9 @@ For example, gst(130) returns 7 (5% is 6.5), gst(50) returns 3 (2.5), gst(25) re
 
 What do I do next?
 Check this task
+
+[** DONE **]
+
 4.Bill.java: predict what casts and double sums print
 
 In Bill.java, make predictCasts() return the lines the code in its comment prints, one string per line, in order, written exactly as Java prints them (a whole number like 7, a double with its decimal point like 7.0, every digit Java shows).
