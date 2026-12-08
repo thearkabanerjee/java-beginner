@@ -87,8 +87,7 @@ public class Bill {
    * Stuck? Press "What do I do next?" under this task.
    */
   static int gst(int amount) {
-    throw new UnsupportedOperationException(
-        "TODO: return the GST");
+    return (int) Math.round(amount * 0.05);
   }
 
   /**
