@@ -1,0 +1,36 @@
+
+1.Ledger.java: make the menu prices constants
+
+In Ledger.java, make MASALA_CHAI, CUTTING_CHAI and BUN_MASKA constants: each must be final, stay static and stay an int, with its real price in rupees: masala chai 40, cutting chai 25, bun maska 50.
+For example, after your change Ledger.MASALA_CHAI is 40, and code that tries to assign it a new value no longer compiles.
+
+What do I do next?
+Check this task
+2.Ledger.java: litres of milk for some cups
+
+In Ledger.java, make milkLitres(cups) return the litres of milk for that many cups, as a double, using MILK_PER_CUP (0.125 litres a cup). No cups need no milk.
+For example, milkLitres(8) returns 1.0, milkLitres(3) returns 0.375, milkLitres(100) returns 12.5 and milkLitres(0) returns 0.0.
+
+What do I do next?
+Check this task
+3.Ledger.java: put the rupee sign in front of a price
+
+In Ledger.java, make priceTag(price) return the price as text with the rupee sign in front and nothing between them: the RUPEE constant, then the digits of the price. A price of 0 gives ₹0.
+For example, priceTag(40) returns ₹40 and priceTag(25) returns ₹25. A result like 8417 means the sign and the price were added as numbers.
+
+What do I do next?
+Check this task
+4.Ledger.java: a year of takings without overflowing
+
+In Ledger.java, make yearlyPaise(cupsPerDay, pricePaise, days) return cupsPerDay times pricePaise times days, as a long, without overflowing an int on the way. All three parameters are ints.
+For example, yearlyPaise(500_000, 4000, 365) returns 730000000000 and yearlyPaise(20, 4000, 1) returns 80000. Even one busy counter, yearlyPaise(2_000, 4000, 365), is 2920000000, already more than an int can hold.
+
+What do I do next?
+Check this task
+5.InterviewLedger.java, predict what an int does past its limit
+
+In Ledger.java, make predictOverflow() return the lines the code in its comment prints, one string per line, in order, written exactly as Java prints them (digits only, with a minus sign for a negative number, no underscores).
+The check runs the same code and compares your list with what Java really printed.
+
+What do I do next?
+Check this task
