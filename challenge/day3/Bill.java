@@ -139,6 +139,6 @@ public class Bill {
    * Stuck? Press "What do I do next?" under this task.
    */
   static List<String> predictTokens() {
-    return List.of(); // Replace with your prediction.
+    return List.of("5", "6", "7", "16", "9"); // Replace with your prediction.
   }
 }
