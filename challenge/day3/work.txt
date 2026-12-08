@@ -35,6 +35,9 @@ The check runs the same code and compares your list with what Java really printe
 
 What do I do next?
 Check this task
+
+[** DONE ** ]
+
 5.InterviewBill.java, predict what ++ before and after give
 
 In Bill.java, make predictTokens() return the lines the code in its comment prints, one string per line, in order, written exactly as Java prints them (whole numbers like 7).
