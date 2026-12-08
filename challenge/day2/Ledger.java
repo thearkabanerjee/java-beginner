@@ -122,6 +122,6 @@ public class Ledger {
    * Stuck? Press "What do I do next?" under this task.
    */
   static List<String> predictOverflow() {
-    return List.of(); // Replace with your prediction.
+    return List.of("2147483647", "-2147483648", "-2", "2147483648", "-2");
   }
 }
