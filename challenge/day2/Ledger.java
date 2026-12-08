@@ -71,8 +71,7 @@ public class Ledger {
    * Stuck? Press "What do I do next?" under this task.
    */
   static String priceTag(int price) {
-    throw new UnsupportedOperationException(
-        "TODO: return the price tag");
+    return String.valueOf(RUPEE) + price;
   }
 
   /**

@@ -27,6 +27,9 @@ For example, priceTag(40) returns ₹40 and priceTag(25) returns ₹25. A result
 
 What do I do next?
 Check this task
+
+[** DONE ** ]
+
 4.Ledger.java: a year of takings without overflowing
 
 In Ledger.java, make yearlyPaise(cupsPerDay, pricePaise, days) return cupsPerDay times pricePaise times days, as a long, without overflowing an int on the way. All three parameters are ints.
