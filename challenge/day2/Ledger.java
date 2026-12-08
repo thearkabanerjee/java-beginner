@@ -52,8 +52,7 @@ public class Ledger {
    * Stuck? Press "What do I do next?" under this task.
    */
   static double milkLitres(int cups) {
-    throw new UnsupportedOperationException(
-        "TODO: return the litres of milk");
+    return (0.125 * cups);
   }
 
   /**

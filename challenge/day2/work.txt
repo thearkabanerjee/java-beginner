@@ -16,6 +16,10 @@ For example, milkLitres(8) returns 1.0, milkLitres(3) returns 0.375, milkLitres(
 
 What do I do next?
 Check this task
+
+[** DONE **] 
+
+
 3.Ledger.java: put the rupee sign in front of a price
 
 In Ledger.java, make priceTag(price) return the price as text with the rupee sign in front and nothing between them: the RUPEE constant, then the digits of the price. A price of 0 gives ₹0.
