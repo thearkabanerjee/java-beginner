@@ -94,8 +94,7 @@ public class Ledger {
    */
   static long yearlyPaise(int cupsPerDay, int pricePaise,
       int days) {
-    throw new UnsupportedOperationException(
-        "TODO: return the takings in paise");
+    return (long) cupsPerDay * pricePaise * days;
   }
 
   /**
